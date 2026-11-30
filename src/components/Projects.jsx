@@ -22,7 +22,16 @@ function ProjectCard({ project, showDetail, index }) {
       content: project.placeholder ? <p>Add a name, description, screenshot, technologies, and links to publish your project here.</p> : (
         <>
           {project.image && <img className="project-detail-image" src={publicAsset(project.image)} alt={project.imageAlt} />}
-          <p>{project.description}</p>
+          {project.details ? (
+            <div className="project-detail-sections">
+              {project.details.map(({ heading, content }) => (
+                <section className="project-detail-section" key={heading}>
+                  <h3>{heading}</h3>
+                  <p>{content}</p>
+                </section>
+              ))}
+            </div>
+          ) : <p>{project.description}</p>}
           <ProjectLinks project={project} />
         </>
       ),
@@ -58,7 +67,7 @@ export function Projects({ showDetail }) {
   return (
     <section id="projects" className="section" aria-labelledby="projects-title">
       <SectionContent>
-        <SectionHeading id="projects-title" icon={FolderOpen} label="Portfolio">Featured Projects</SectionHeading>
+        <SectionHeading id="projects-title" icon={FolderOpen} label="Portfolio">Projects</SectionHeading>
         <div className="projects-grid">
           {projects.map((project, index) => <ProjectCard key={project.id} project={project} index={index} showDetail={showDetail} />)}
         </div>

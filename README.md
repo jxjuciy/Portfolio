@@ -24,7 +24,7 @@ Run `npm run build` to create the production site in `dist/`. Run `npm run previ
 | Education | `src/data/education.js` |
 | Experience | `src/data/experience.js` |
 | Skills | `src/data/skills.js` |
-| Featured projects | `src/data/projects.js` |
+| Projects | `src/data/projects.js` |
 | Contact details | `src/data/contact.js` |
 
 ### Replace the profile picture
