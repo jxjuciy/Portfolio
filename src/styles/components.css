@@ -273,13 +273,17 @@ details[open] summary .expand-icon { transform: rotate(180deg); }
 .project-status { display: inline-flex; align-items: center; gap: 6px; color: #accbff; font-size: .875rem; font-weight: 700; }
 
 .resume-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.resume-card { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: 20px; }
+.resume-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.resume-preview { display: block; width: 100%; padding: 0; aspect-ratio: .75; overflow: hidden; border: 0; border-bottom: 1px solid var(--line); border-radius: 13px 13px 0 0; background: #fff; cursor: zoom-in; }
+.resume-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.resume-card-body { display: flex; flex: 1; flex-direction: column; gap: 18px; padding: 18px; }
 .resume-card-heading { display: flex; align-items: center; gap: 14px; }
 .resume-card-copy { display: grid; gap: 5px; min-width: 0; }
 .resume-card-copy h3 { font-size: 1.1rem; }
 .resume-card-copy p { color: var(--soft); font-size: .9375rem; line-height: 1.5; }
 .resume-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .resume-actions .button { position: relative; }
+.resume-detail-image { display: block; width: 100%; height: auto; margin: 10px auto 0; background: #fff; }
 
 .contact-section { border-bottom: 0; }
 .contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; }

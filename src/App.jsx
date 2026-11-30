@@ -28,7 +28,7 @@ export function App() {
           <Experience />
           <Skills showDetail={setDetail} />
           <Projects showDetail={setDetail} />
-          <Resumes />
+          <Resumes showDetail={setDetail} />
           <Contact showDetail={setDetail} />
         </div>
       </main>

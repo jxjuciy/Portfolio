@@ -50,4 +50,4 @@ For experience, fill in the title, organization, dates, responsibilities, and sk
 
 ### Update the resume PDFs
 
-Replace `public/resumes/designed-resume.pdf` and `public/resumes/plain-text-resume.pdf` to update the files shown in the My Resume section. Each resume can be viewed in a new tab or downloaded as a PDF.
+Replace each PNG preview and matching PDF in `public/resumes/` to update the cards and downloads in the My Resume section. Clicking a preview opens it in the on-page viewer.
