@@ -47,6 +47,6 @@ In `src/data/contact.js`, set `label` to the public username and `url` to the fu
 
 For experience, fill in the title, organization, dates, responsibilities, and skills, then set `placeholder` to `false`.
 
-### Update the resume PDFs
+### Update document previews and PDFs
 
-Replace each PNG preview and matching PDF in `public/resumes/` to update the cards and downloads in the Documentation Sample section. Clicking a preview opens it in the on-page viewer.
+Replace each PNG preview and matching PDF in `public/resumes/` to update the cards and downloads in the Documentation Sample section. Clicking a preview opens it in the on-page viewer. The Developer Guide's copyable text is in `src/components/Resumes.jsx`.
