@@ -49,4 +49,4 @@ For experience, fill in the title, organization, dates, responsibilities, and sk
 
 ### Update the resume PDFs
 
-Replace each PNG preview and matching PDF in `public/resumes/` to update the cards and downloads in the My Resume section. Clicking a preview opens it in the on-page viewer.
+Replace each PNG preview and matching PDF in `public/resumes/` to update the cards and downloads in the Documentation Sample section. Clicking a preview opens it in the on-page viewer.
