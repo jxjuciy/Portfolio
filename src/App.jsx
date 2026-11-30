@@ -4,6 +4,7 @@ import { Hero } from './components/Hero.jsx'
 import { Education, Experience } from './components/History.jsx'
 import { Skills } from './components/Skills.jsx'
 import { Projects } from './components/Projects.jsx'
+import { Resumes } from './components/Resumes.jsx'
 import { Contact } from './components/Contact.jsx'
 import { Footer } from './components/Footer.jsx'
 import { Modal } from './components/Shared.jsx'
@@ -27,6 +28,7 @@ export function App() {
           <Experience />
           <Skills showDetail={setDetail} />
           <Projects showDetail={setDetail} />
+          <Resumes />
           <Contact showDetail={setDetail} />
         </div>
       </main>

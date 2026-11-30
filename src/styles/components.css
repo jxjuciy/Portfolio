@@ -272,6 +272,15 @@ details[open] summary .expand-icon { transform: rotate(180deg); }
 .project-links a:hover { text-decoration: underline; }
 .project-status { display: inline-flex; align-items: center; gap: 6px; color: #accbff; font-size: .875rem; font-weight: 700; }
 
+.resume-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.resume-card { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: 20px; }
+.resume-card-heading { display: flex; align-items: center; gap: 14px; }
+.resume-card-copy { display: grid; gap: 5px; min-width: 0; }
+.resume-card-copy h3 { font-size: 1.1rem; }
+.resume-card-copy p { color: var(--soft); font-size: .9375rem; line-height: 1.5; }
+.resume-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.resume-actions .button { position: relative; }
+
 .contact-section { border-bottom: 0; }
 .contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; }
 .contact-card { min-height: 77px; width: 100%; }
@@ -337,6 +346,7 @@ details[open] summary .expand-icon { transform: rotate(180deg); }
   .hero-meta { margin-top: 17px; }
   .hero-actions { margin-top: 21px; }
   .education-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .resume-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 470px) {

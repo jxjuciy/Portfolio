@@ -47,3 +47,7 @@ In `src/data/contact.js`, set `label` to the public username and `url` to the fu
 ### Add experience or certificates
 
 For experience, fill in the title, organization, dates, responsibilities, and skills, then set `placeholder` to `false`. For certificates, add entries with a `title`, `issuer`, and optional `credentialUrl`.
+
+### Update the resume PDFs
+
+Replace `public/resumes/designed-resume.pdf` and `public/resumes/plain-text-resume.pdf` to update the files shown in the My Resume section. Each resume can be viewed in a new tab or downloaded as a PDF.
