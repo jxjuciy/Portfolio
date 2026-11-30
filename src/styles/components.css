@@ -82,21 +82,22 @@
   mask-image: radial-gradient(ellipse at 25% 18%, #000 0%, #000a 33%, transparent 72%);
 }
 .hero-layout {
-  min-height: 522px;
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
   display: grid;
-  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   align-items: center;
-  gap: clamp(46px, 7vw, 110px);
-  padding-block: 64px;
+  gap: clamp(32px, 5vw, 78px);
+  padding-block: 44px;
 }
 .portrait {
   width: 100%;
-  max-width: 520px;
-  height: 100%;
-  min-height: 470px;
-  align-self: stretch;
+  max-width: 560px;
+  height: auto;
+  min-height: 0;
+  align-self: center;
   min-width: 0;
-  aspect-ratio: auto;
+  aspect-ratio: 1;
   position: relative;
   isolation: isolate;
   border: 1px solid #365783;
@@ -155,7 +156,7 @@
 .hero-copy { min-width: 0; }
 .eyebrow { display: flex; align-items: center; gap: 8px; color: var(--blue); font-size: .875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .hero-eyebrow { width: fit-content; }
-.hero h1 { font-size: clamp(2.35rem, 5vw, 4.3rem); line-height: 1; letter-spacing: -.065em; font-weight: 700; margin: 16px 0 10px; overflow-wrap: anywhere; }
+.hero h1 { font-size: clamp(2.2rem, 5.2vw, 4.7rem); line-height: 1; letter-spacing: -.065em; font-weight: 700; margin: 16px 0 10px; white-space: nowrap; }
 .name-period { color: #5b96ff; }
 .hero-role { margin-bottom: 18px; color: var(--blue); font: 600 clamp(1.05rem, 1.8vw, 1.35rem)/1.35 var(--headings); }
 .intro { color: #b4c1d5; font-size: clamp(1.015rem, 1.6vw, 1.18rem); line-height: 1.67; max-width: 53ch; }
@@ -333,7 +334,7 @@ details[open] summary .expand-icon { transform: rotate(180deg); }
   .nav-links a { padding: 11px 8px; border-radius: 6px; }
   .nav-links a[aria-current] { background: #132342; }
   .nav-links a[aria-current]::after { content: none; }
-  .hero-layout { gap: 35px; min-height: auto; padding-block: 63px; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); }
+  .hero-layout { gap: 35px; padding-block: 44px; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
   .skills-layout { grid-template-columns: minmax(0, 1fr); gap: 17px; }
   .certificate-card { min-height: 79px; }
 }
@@ -347,7 +348,7 @@ details[open] summary .expand-icon { transform: rotate(180deg); }
   .section-heading { margin-bottom: 20px; }
   .hero-layout { grid-template-columns: minmax(0, 1fr); gap: 30px; padding-block: 34px 45px; }
   .portrait { width: min(76%, 320px); height: auto; min-height: 0; aspect-ratio: 1.115; margin-inline: auto; }
-  .hero h1 { margin-block: 12px 15px; }
+  .hero h1 { margin-block: 12px 8px; font-size: clamp(1.95rem, 9.6vw, 2.8rem); }
   .hero-meta { margin-top: 17px; }
   .hero-actions { margin-top: 21px; }
   .education-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
