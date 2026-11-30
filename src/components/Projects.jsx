@@ -1,11 +1,11 @@
-import { ArrowUpRight, CodeXml, FolderOpen, Github, Image as ImageIcon } from 'lucide-react'
+import { ArrowUpRight, CodeXml, ExternalLink as ExternalLinkIcon, FolderOpen, Github, Image as ImageIcon } from 'lucide-react'
 import { projects } from '../data/projects.js'
 import { ExternalLink, publicAsset, Reveal, SectionHeading } from './Shared.jsx'
 
 function ProjectLinks({ project }) {
   return (
     <div className="project-links">
-      {project.liveUrl && <ExternalLink href={project.liveUrl}>View Project <ArrowUpRight className="project-arrow" size={16} aria-hidden="true" /></ExternalLink>}
+      {project.liveUrl && <ExternalLink href={project.liveUrl}><ExternalLinkIcon size={16} aria-hidden="true" /> Live Website</ExternalLink>}
       {project.repositoryUrl && <ExternalLink href={project.repositoryUrl}><Github size={16} aria-hidden="true" /> GitHub Repository</ExternalLink>}
       {project.status && <span className="project-status"><Github size={16} aria-hidden="true" /> {project.status}</span>}
     </div>
