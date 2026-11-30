@@ -26,7 +26,7 @@ export function App() {
         <div className="shell content-sections">
           <Education />
           <Experience />
-          <Skills showDetail={setDetail} />
+          <Skills />
           <Projects showDetail={setDetail} />
           <Resumes showDetail={setDetail} />
           <Contact showDetail={setDetail} />

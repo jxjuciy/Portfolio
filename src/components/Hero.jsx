@@ -1,5 +1,4 @@
 import { ArrowDown, MapPin } from 'lucide-react'
-import { motion, useReducedMotion } from 'framer-motion'
 import { profile } from '../data/profile.js'
 import { publicAsset } from './Shared.jsx'
 
@@ -26,15 +25,9 @@ function Portrait() {
 }
 
 export function Hero() {
-  const reducedMotion = useReducedMotion()
   return (
     <section id="about" className="hero" aria-labelledby="hero-name">
-      <motion.div
-        className="shell hero-layout"
-        initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: reducedMotion ? 0 : 0.55 }}
-      >
+      <div className="shell hero-layout">
         <Portrait />
         <div className="hero-copy">
           <h1 id="hero-name">{profile.name}</h1>
@@ -49,7 +42,7 @@ export function Hero() {
             <a className="button" href="#contact">Contact Me</a>
           </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   )
 }

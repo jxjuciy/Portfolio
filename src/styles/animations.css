@@ -15,7 +15,6 @@
   }
   .project-card:hover .project-preview img, .project-card:hover .preview-art { transform: scale(1.075); }
   .project-card:hover .project-arrow { transform: translate(2px, -2px); }
-  .marquee:hover .marquee-track { animation-play-state: paused; }
 }
 @media (hover: none), (pointer: coarse) {
   .interactive:active {
@@ -24,34 +23,9 @@
     border-color: #4e83e1;
   }
 }
-.marquee-track { animation: scroll-skills 33s linear infinite; }
-.marquee[data-paused='true'] .marquee-track { animation-play-state: paused; }
-.marquee:has(:focus-visible) { overflow: visible; mask-image: none; padding-inline: 9px; }
-.marquee:has(:focus-visible) .marquee-track { animation: none; width: 100%; }
-.marquee:has(:focus-visible) .skill-group { flex-wrap: wrap; flex-basis: 100%; padding-right: 0; }
-.marquee:has(:focus-visible) .skill-group[aria-hidden] { display: none; }
-@keyframes scroll-skills {
-  to { transform: translateX(-50%); }
-}
-@keyframes section-frame-shift {
-  from { background-position: 0 0, 0% 50%; }
-  to { background-position: 0 0, 100% 50%; }
-}
-@keyframes section-glow-drift {
-  from { background-position: 0% 0%, 100% 100%; }
-  to { background-position: 100% 30%, 0% 70%; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
-    animation-duration: .01ms !important;
     transition-duration: .01ms !important;
     scroll-behavior: auto !important;
   }
-  .interactive:hover, .interactive:active, .project-card:hover .project-preview img,
-  .project-card:hover .preview-art, .project-card:hover .project-arrow { transform: none; }
-  .marquee { overflow: visible; mask-image: none; padding-inline: 9px; }
-  .marquee-track { animation: none; width: 100%; }
-  .skill-group { flex-wrap: wrap; flex-basis: 100%; padding-right: 0; }
-  .skill-group[aria-hidden], .motion-toggle { display: none; }
 }

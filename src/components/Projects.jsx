@@ -1,6 +1,6 @@
 import { ArrowUpRight, CodeXml, ExternalLink as ExternalLinkIcon, FolderOpen, Github, Image as ImageIcon } from 'lucide-react'
 import { projects } from '../data/projects.js'
-import { ExternalLink, publicAsset, Reveal, SectionHeading } from './Shared.jsx'
+import { ExternalLink, publicAsset, SectionContent, SectionHeading } from './Shared.jsx'
 
 function ProjectLinks({ project }) {
   return (
@@ -57,12 +57,12 @@ function ProjectCard({ project, showDetail, index }) {
 export function Projects({ showDetail }) {
   return (
     <section id="projects" className="section" aria-labelledby="projects-title">
-      <Reveal>
+      <SectionContent>
         <SectionHeading id="projects-title" icon={FolderOpen} label="Portfolio">Featured Projects</SectionHeading>
         <div className="projects-grid">
           {projects.map((project, index) => <ProjectCard key={project.id} project={project} index={index} showDetail={showDetail} />)}
         </div>
-      </Reveal>
+      </SectionContent>
     </section>
   )
 }

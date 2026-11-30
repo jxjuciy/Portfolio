@@ -1,5 +1,5 @@
 import { Download, Eye, FileText } from 'lucide-react'
-import { publicAsset, Reveal, SectionHeading } from './Shared.jsx'
+import { publicAsset, SectionContent, SectionHeading } from './Shared.jsx'
 
 const resumes = [
   {
@@ -59,12 +59,12 @@ function ResumeCard({ resume, showDetail }) {
 export function Resumes({ showDetail }) {
   return (
     <section id="resume" className="section" aria-labelledby="resume-title">
-      <Reveal>
+      <SectionContent>
         <SectionHeading id="resume-title" icon={FileText} label="Career Documents">My Resume</SectionHeading>
         <div className="resume-grid">
           {resumes.map((resume) => <ResumeCard key={resume.id} resume={resume} showDetail={showDetail} />)}
         </div>
-      </Reveal>
+      </SectionContent>
     </section>
   )
 }

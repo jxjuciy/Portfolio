@@ -1,6 +1,6 @@
 # Developer Portfolio
 
-A responsive personal portfolio built with React, Vite, Lucide React, Framer Motion, and CSS.
+A responsive personal portfolio built with React, Vite, Lucide React, and CSS.
 
 ## Run it in Visual Studio Code
 
@@ -12,7 +12,7 @@ A responsive personal portfolio built with React, Vite, Lucide React, Framer Mot
    npm run dev
    ```
 
-3. Open the local URL printed by Vite, usually http://localhost:5173.
+3. Open the local URL printed by Vite, usually http://localhost:5174.
 
 Run `npm run build` to create the production site in `dist/`. Run `npm run preview` to check that build locally.
 
@@ -24,7 +24,6 @@ Run `npm run build` to create the production site in `dist/`. Run `npm run previ
 | Education | `src/data/education.js` |
 | Experience | `src/data/experience.js` |
 | Skills | `src/data/skills.js` |
-| Certificates | `src/data/certificates.js` |
 | Featured projects | `src/data/projects.js` |
 | Contact details | `src/data/contact.js` |
 
@@ -44,9 +43,9 @@ Copy your picture to `public/images/profile.jpg` and set `photo: 'images/profile
 
 In `src/data/contact.js`, set `label` to the public username and `url` to the full profile URL for each social platform. For Email and Phone, enter your email address or international phone number in `label`. The site creates the `mailto:` and `tel:` links. Empty contact cards show a pending message.
 
-### Add experience or certificates
+### Add experience
 
-For experience, fill in the title, organization, dates, responsibilities, and skills, then set `placeholder` to `false`. For certificates, add entries with a `title`, `issuer`, and optional `credentialUrl`.
+For experience, fill in the title, organization, dates, responsibilities, and skills, then set `placeholder` to `false`.
 
 ### Update the resume PDFs
 

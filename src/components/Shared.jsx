@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Database, X } from 'lucide-react'
 
 export function publicAsset(path) {
@@ -16,19 +15,8 @@ export function SectionHeading({ id, icon: Icon, label, children, description })
   )
 }
 
-export function Reveal({ children, className }) {
-  const reducedMotion = useReducedMotion()
-  return (
-    <motion.div
-      className={className}
-      initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.05 }}
-      transition={{ duration: reducedMotion ? 0 : 0.45, ease: 'easeOut' }}
-    >
-      {children}
-    </motion.div>
-  )
+export function SectionContent({ children, className }) {
+  return <div className={className}>{children}</div>
 }
 
 export function BrandIcon({ icon, size = 20 }) {
@@ -46,7 +34,6 @@ export function ExternalLink({ href, children, ...props }) {
 
 export function Modal({ detail, onClose }) {
   const dialog = useRef(null)
-  const reducedMotion = useReducedMotion()
   const isOpen = Boolean(detail)
 
   useEffect(() => {
@@ -62,22 +49,15 @@ export function Modal({ detail, onClose }) {
       onCancel={(event) => { event.preventDefault(); onClose() }}
       onClick={(event) => { if (event.target === event.currentTarget) onClose() }}
     >
-      <AnimatePresence>
-        {detail && (
-          <motion.div
-            className="modal-panel"
-            initial={reducedMotion ? false : { opacity: 0, y: 8, scale: 0.98 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            transition={{ duration: reducedMotion ? 0 : 0.22 }}
-          >
-            <button className="icon-button modal-close" type="button" aria-label="Close dialog" onClick={onClose} autoFocus>
-              <X size={22} aria-hidden="true" />
-            </button>
-            <h2 id="modal-title">{detail.title}</h2>
-            {detail.content}
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {detail && (
+        <div className="modal-panel">
+          <button className="icon-button modal-close" type="button" aria-label="Close dialog" onClick={onClose} autoFocus>
+            <X size={22} aria-hidden="true" />
+          </button>
+          <h2 id="modal-title">{detail.title}</h2>
+          {detail.content}
+        </div>
+      )}
     </dialog>
   )
 }

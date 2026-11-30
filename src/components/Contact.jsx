@@ -1,7 +1,7 @@
 import { ArrowUpRight, Linkedin, Mail, Phone, Send } from 'lucide-react'
 import { siFacebook, siGithub, siInstagram, siTiktok } from 'simple-icons'
 import { contacts } from '../data/contact.js'
-import { BrandIcon, ExternalLink, Reveal, SectionHeading } from './Shared.jsx'
+import { BrandIcon, ExternalLink, SectionContent, SectionHeading } from './Shared.jsx'
 
 const brands = { github: siGithub, facebook: siFacebook, instagram: siInstagram, tiktok: siTiktok }
 const icons = { linkedin: Linkedin, email: Mail, phone: Phone }
@@ -45,7 +45,7 @@ function ContactCard({ contact, showDetail }) {
 export function Contact({ showDetail }) {
   return (
     <section id="contact" className="section contact-section" aria-labelledby="contact-title">
-      <Reveal>
+      <SectionContent>
         <SectionHeading
           id="contact-title"
           icon={Send}
@@ -57,7 +57,7 @@ export function Contact({ showDetail }) {
         <div className="contact-grid">
           {contacts.map((contact) => <ContactCard key={contact.id} contact={contact} showDetail={showDetail} />)}
         </div>
-      </Reveal>
+      </SectionContent>
     </section>
   )
 }

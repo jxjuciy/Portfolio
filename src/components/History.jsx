@@ -1,12 +1,12 @@
 import { BriefcaseBusiness, ChevronDown, GraduationCap } from 'lucide-react'
 import { education } from '../data/education.js'
 import { experience } from '../data/experience.js'
-import { Reveal, SectionHeading } from './Shared.jsx'
+import { SectionContent, SectionHeading } from './Shared.jsx'
 
 export function Education() {
   return (
     <section id="education" className="section" aria-labelledby="education-title">
-      <Reveal>
+      <SectionContent>
         <SectionHeading id="education-title" icon={GraduationCap} label="Academic Background">Education</SectionHeading>
         <div className="education-grid">
           {education.map(({ id, school, program, period, note }) => (
@@ -20,7 +20,7 @@ export function Education() {
             </details>
           ))}
         </div>
-      </Reveal>
+      </SectionContent>
     </section>
   )
 }
@@ -28,7 +28,7 @@ export function Education() {
 export function Experience() {
   return (
     <section id="experience" className="section" aria-labelledby="experience-title">
-      <Reveal>
+      <SectionContent>
         <SectionHeading id="experience-title" icon={BriefcaseBusiness} label="Freelance Work">Experience</SectionHeading>
         <div className="experience-list">
           {experience.map(({ id, title, company, period, responsibilities, skills, placeholder }) => (
@@ -53,7 +53,7 @@ export function Experience() {
             </details>
           ))}
         </div>
-      </Reveal>
+      </SectionContent>
     </section>
   )
 }
