@@ -37,7 +37,8 @@ export function Hero() {
       >
         <Portrait />
         <div className="hero-copy">
-          <h1 id="hero-name">HI I'M ADRIAN</h1>
+          <h1 id="hero-name">{profile.name}</h1>
+          <p className="hero-role">({profile.role})</p>
           <p className="intro">{profile.about}</p>
           <div className="hero-meta">
             <span className="availability"><span aria-hidden="true" /> {profile.availability}</span>
