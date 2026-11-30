@@ -35,13 +35,25 @@ export const projects = [
     placeholder: false,
     category: 'Inventory Management Dashboard',
     title: 'RSA MiniStock',
-    description: 'Implemented product record management including images, prices, and stock quantities; built a dashboard for product totals, stock levels, inventory value, and low-stock items.',
+    description: 'A centralized inventory system for managing product records, images, prices, and stock, with a dashboard for inventory value and low-stock items.',
     technologies: ['Python', 'HTML5', 'CSS3', 'JavaScript', 'MySQL'],
     image: 'images/rsa-ministock.png',
     imageAlt: 'RSA MiniStock inventory dashboard',
     liveUrl: '',
     repositoryUrl: 'https://github.com/jxjuciy/RSA-MiniStock.git',
     details: [
+      {
+        heading: 'The Problem',
+        content: 'Managing product records, prices, images, and stock quantities manually can make inventory monitoring difficult. RSA MiniStock addresses this problem by providing a centralized system for managing products and monitoring inventory information.',
+      },
+      {
+        heading: 'Architecture and Tech Stack',
+        content: 'RSA MiniStock uses Python for backend processing, HTML5 for page structure, CSS3 for interface styling, JavaScript for interactive features, and MySQL for storing product records, prices, images, and stock quantities.',
+      },
+      {
+        heading: 'My Contributions',
+        content: 'I developed the inventory management system by implementing product registration, product image management, price and quantity records, and a dashboard that displays total products, stock quantities, inventory value, and low-stock items.',
+      },
       {
         heading: 'Results and Testing',
         content: 'The completed system successfully manages product records, displays inventory information through a dashboard, calculates total inventory value, monitors stock quantities, and identifies low-stock items for easier inventory management.',
