@@ -4,7 +4,7 @@ export const profile = {
   photo: 'images/profile.png',
   location: 'Philippines',
   availability: 'Open to Opportunities',
-  about: 'I am a BSIT 3rd year student, and I have a passion for front-end development, UI/UX design, and Artificial Intelligence, Machine Learning, IoT, and Embedded Systems. I have experience in building websites, creating user-friendly solutions, and helping with online selling and land sales.',
+  about: 'Third-year BSIT student focused on web development, UI/UX design, and computer vision. Experienced in building responsive web applications and inventory systems using Python, Django, JavaScript, Tailwind CSS, and MySQL/PostgreSQL, as well as designing interfaces in Figma. Also experienced in supporting online retail and real estate sales.',
 }
 
 // Photo paths are relative to public/, for example "images/profile.jpg".
